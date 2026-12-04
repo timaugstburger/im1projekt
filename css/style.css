@@ -8,6 +8,10 @@
     --schrift-titel: "DM Mono", monospace;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body.dark {
     --farbe-text: #f2f2f2;
     --farbe-hintergrund-1: #121212;
@@ -220,4 +224,93 @@ nav a[aria-current="page"] {
 .punkt-worb {
     left: 46.2%;
     top: 21.4%;
+}
+
+.wartehaeuser {
+    padding: 133px 64px 0;
+}
+
+.wartehaeuser h2 {
+    margin: 16px 0 64px;
+}
+
+.wartehaus {
+    display: grid;
+    grid-template-columns: minmax(0, 627px) minmax(0, 676px);
+    grid-template-areas:
+        ". titel"
+        "text bild";
+    justify-content: space-between;
+    column-gap: 64px;
+    row-gap: 32px;
+    scroll-margin-top: 64px;
+}
+
+.wartehaus + .wartehaus {
+    margin-top: 440px;
+}
+
+.wartehaus.gespiegelt {
+    grid-template-columns: minmax(0, 676px) minmax(0, 627px);
+    grid-template-areas:
+        "titel ."
+        "bild text";
+}
+
+.wartehaus h3 {
+    grid-area: titel;
+}
+
+.wartehaus figure {
+    grid-area: bild;
+    margin: 0;
+}
+
+.wartehaus-text {
+    grid-area: text;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 31px;
+}
+
+.wartehaus-text h4 {
+    margin: 0;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.wartehaus-text p {
+    margin: 0;
+}
+
+.personen {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.kameradaten {
+    display: flex;
+    gap: 32px;
+    margin-top: 16px;
+    font-family: var(--schrift-titel);
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 421px;
+    padding: 36px 64px;
+    background-color: var(--farbe-hintergrund-2);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+footer p {
+    margin: 0;
 }
