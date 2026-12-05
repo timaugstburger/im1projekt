@@ -314,3 +314,7 @@ footer {
 footer p {
     margin: 0;
 }
+
+body.dark .karte-bild img {
+    filter: invert(1) hue-rotate(180deg) brightness(1.5);
+}
