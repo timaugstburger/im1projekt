@@ -1,10 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond Glass – Kontakt</title>
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=DM+Mono:wght@500&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
+<header>
+    <nav aria-label="Hauptnavigation">
+        <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="ueber-mich.html">über mich</a></li>
+            <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+    </nav>
+    <button type="button" id="theme-toggle">Dunkel</button>
+</header>
+
+<main class="kontakt">
+    <h1>Kontakt</h1>
+
+    <form class="kontaktformular" action="#" method="post">
+        <div class="feld">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Dein Name" autocomplete="name" required>
+        </div>
+
+        <div class="feld">
+            <label for="email">E-Mail</label>
+            <input type="email" id="email" name="email" placeholder="name@beispiel.ch" autocomplete="email" required>
+        </div>
+
+        <div class="feld feld-breit">
+            <label for="betreff">Betreff</label>
+            <input type="text" id="betreff" name="betreff" placeholder="Worum geht es?">
+        </div>
+
+        <div class="feld feld-breit">
+            <label for="nachricht">Nachricht</label>
+            <textarea id="nachricht" name="nachricht" rows="3" placeholder="Schreib deine Nachricht …"
+                      required></textarea>
+        </div>
+
+        <button type="submit" class="senden">Nachricht senden</button>
+    </form>
+
+    <section class="impressum">
+        <h2>Impressum</h2>
+
+        <h3>Verantwortlich für diese Website</h3>
+        <address>
+            Tim Augstburger<br>
+            Fachhochschule Graubünden FHGR<br>
+            Multimedia Production<br>
+            Holzikofenweg 8<br>
+            3007 Bern, Schweiz<br>
+            <a href="mailto:tim.augstburger@students.fhgr.ch">tim.augstburger@students.fhgr.ch</a>
+        </address>
+
+        <h3>Über das Projekt</h3>
+        <p>Das Projekt «Beyond Glass» mit den gezeigten Bildern ist ein Berufsmaturitätsprojekt von Joline Hänni. Die
+            Website wurde von Tim Augstburger umgesetzt und dient ausschliesslich nichtkommerziellen Zwecken.</p>
+
+        <h3>Bildrechte</h3>
+        <p>Alle Fotografien und Texte auf dieser Website stammen, sofern nicht anders angegeben, von Tim Augstburger.
+            Eine Verwendung oder Weitergabe ist nur mit schriftlicher Zustimmung erlaubt.</p>
+
+        <h3>Haftungsausschluss</h3>
+        <p>Trotz sorgfältiger Prüfung übernehme ich keine Haftung für die Inhalte externer Links. Für deren Inhalt sind
+            ausschliesslich die jeweiligen Betreiber/innen verantwortlich.</p>
+    </section>
+</main>
+
+<footer>
+    <nav aria-label="Fusszeile">
+        <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="ueber-mich.html">über mich</a></li>
+            <li><a href="kontakt.html">Kontakt / Impressum</a></li>
+        </ul>
+    </nav>
+    <p>© Tim Augstburger</p>
+</footer>
 
 </body>
 </html>
