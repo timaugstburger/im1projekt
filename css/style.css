@@ -318,3 +318,50 @@ footer p {
 body.dark .karte-bild img {
     filter: invert(1) hue-rotate(180deg) brightness(1.5);
 }
+
+.ueber-mich {
+    padding: 0 64px;
+}
+
+.ueber-mich h1 {
+    font-size: 56px;
+    line-height: 72px;
+}
+
+.ueber-mich-inhalt {
+    display: grid;
+    grid-template-columns: minmax(0, 600px) minmax(0, 558px);
+    justify-content: space-between;
+    column-gap: 64px;
+    margin-top: 73px;
+}
+
+.ueber-mich-text {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.ueber-mich-text h2 {
+    font-family: var(--schrift-text);
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: 700;
+}
+
+.ueber-mich-text p {
+    margin: 0;
+}
+
+.ueber-mich-text p + p {
+    margin-top: 16px;
+}
+
+.equipment {
+    margin: 0;
+    padding-left: 24px;
+}
+
+.ueber-mich + footer {
+    margin-top: 169px;
+}
