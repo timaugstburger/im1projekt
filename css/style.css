@@ -465,4 +465,9 @@ body.dark .karte-bild img {
     outline: 2px solid var(--farbe-detail);
     outline-offset: -1px;
 }
-¬
+
+.senden.gesendet {
+    background-color: var(--farbe-hintergrund-2);
+    color: var(--farbe-text);
+    cursor: default;
+}
