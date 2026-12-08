@@ -471,3 +471,180 @@ body.dark .karte-bild img {
     color: var(--farbe-text);
     cursor: default;
 }
+
+@media (max-width: 600px) {
+
+    header {
+        position: absolute;
+        top: 72px;
+        right: 24px;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 8px;
+        padding: 0;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 8px;
+    }
+
+    main {
+        padding-top: 72px;
+    }
+
+    h1 {
+        max-width: 260px;
+        font-size: 56px;
+        line-height: 72px;
+    }
+
+    h2 {
+        font-size: 36px;
+        line-height: 44px;
+    }
+
+    h3 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 32px 24px;
+    }
+
+    footer nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        column-gap: 24px;
+        row-gap: 0;
+    }
+
+    nav ul {
+        line-height: 24px;
+    }
+
+    .hero,
+    .projekt,
+    .karte,
+    .wartehaeuser {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .hero .etikett,
+    .hero img {
+        margin-top: 0;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    .projekt {
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        padding-top: 64px;
+    }
+
+    .projekt-text h3 {
+        margin-top: 40px;
+    }
+
+    .credits {
+        margin-top: 0;
+        gap: 64px;
+    }
+
+    .person p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .karte {
+        padding-top: 64px;
+    }
+
+    .karte p {
+        margin: 24px 0;
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .karte-bild {
+        aspect-ratio: 1;
+        overflow: hidden;
+    }
+
+    .karte-bild img {
+        position: absolute;
+        top: -5.4%;
+        left: -39.3%;
+        width: 226%;
+        max-width: none;
+    }
+
+    .kartenpunkt {
+        width: 36px;
+        height: 36px;
+    }
+
+    .punkt-worbboden {
+        left: 63.1%;
+        top: 11.3%;
+    }
+
+    .punkt-kiesen {
+        left: 69.4%;
+        top: 76.6%;
+    }
+
+    .punkt-worb {
+        left: 65.1%;
+        top: 21.8%;
+    }
+
+    .wartehaeuser {
+        padding-top: 64px;
+    }
+
+    .wartehaeuser h2 {
+        margin: 24px 0 96px;
+    }
+
+    .wartehaus,
+    .wartehaus.gespiegelt {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "titel"
+            "bild"
+            "text";
+        row-gap: 16px;
+    }
+
+    .wartehaus + .wartehaus {
+        margin-top: 96px;
+    }
+
+    .wartehaus-text {
+        gap: 16px;
+        padding-bottom: 0;
+    }
+
+    footer {
+        margin-top: 64px;
+    }
+}
