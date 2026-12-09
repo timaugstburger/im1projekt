@@ -647,4 +647,48 @@ body.dark .karte-bild img {
     footer {
         margin-top: 64px;
     }
+
+    .ueber-mich,
+    .kontakt {
+        padding: 72px 24px 0;
+    }
+
+    .ueber-mich-inhalt {
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        margin-top: 64px;
+    }
+
+    .ueber-mich-inhalt img {
+        order: -1;
+    }
+
+    .ueber-mich-text {
+        gap: 32px;
+    }
+
+    .kontaktformular {
+        grid-template-columns: 1fr;
+        margin-top: 64px;
+    }
+
+    .feld-breit {
+        grid-column: auto;
+    }
+
+    .senden {
+        justify-self: stretch;
+        width: auto;
+    }
+
+    .impressum {
+        margin-top: 64px;
+    }
+
+    .ueber-mich + footer,
+    .kontakt + footer {
+        margin-top: 64px;
+    }
 }
+
