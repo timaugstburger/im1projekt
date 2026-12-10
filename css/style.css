@@ -1,3 +1,4 @@
+/* Variablen und Dark Mode */
 :root {
     --farbe-text: #000000;
     --farbe-hintergrund-1: #eeeeee;
@@ -9,15 +10,16 @@
     --schrift-titel: "DM Mono", monospace;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
-body.dark {
+body[data-theme="dark"] {
     --farbe-text: #f2f2f2;
     --farbe-hintergrund-1: #121212;
     --farbe-hintergrund-2: #242424;
     --farbe-feld: #242424;
+}
+
+/* Grundeinstellungen */
+html {
+    scroll-behavior: smooth;
 }
 
 *,
@@ -77,6 +79,7 @@ h3 {
     text-transform: uppercase;
 }
 
+/* Header und Navigation */
 header {
     display: flex;
     justify-content: flex-end;
@@ -114,6 +117,7 @@ nav a[aria-current="page"] {
     cursor: pointer;
 }
 
+/* Startseite: Hero */
 .hero {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -140,6 +144,7 @@ nav a[aria-current="page"] {
     margin-top: 157px;
 }
 
+/* Startseite: Projekt */
 .projekt {
     display: grid;
     grid-template-columns: minmax(0, 600px) minmax(0, 440px);
@@ -183,6 +188,7 @@ nav a[aria-current="page"] {
     text-align: right;
 }
 
+/* Startseite: Karte */
 .karte {
     padding: 84px 64px 0;
 }
@@ -228,6 +234,11 @@ nav a[aria-current="page"] {
     top: 21.4%;
 }
 
+body[data-theme="dark"] .karte-bild img {
+    filter: invert(1) hue-rotate(180deg) brightness(1.5);
+}
+
+/* Startseite: Wartehäuser */
 .wartehaeuser {
     padding: 133px 64px 0;
 }
@@ -302,6 +313,7 @@ nav a[aria-current="page"] {
     font-weight: 500;
 }
 
+/* Footer */
 footer {
     display: flex;
     justify-content: space-between;
@@ -317,10 +329,7 @@ footer p {
     margin: 0;
 }
 
-body.dark .karte-bild img {
-    filter: invert(1) hue-rotate(180deg) brightness(1.5);
-}
-
+/* Über mich */
 .ueber-mich {
     padding: 0 64px;
 }
@@ -368,6 +377,7 @@ body.dark .karte-bild img {
     margin-top: 169px;
 }
 
+/* Kontakt und Impressum */
 .kontakt {
     padding: 0 64px;
 }
@@ -381,21 +391,37 @@ body.dark .karte-bild img {
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 32px;
-    row-gap: 16px;
+    row-gap: 8px;
     margin-top: 73px;
 }
 
-.feld {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.feld-breit {
+.kontaktformular label,
+.kontaktformular input,
+.kontaktformular textarea {
     grid-column: 1 / 3;
 }
 
-.feld label {
+label[for="name"],
+#name {
+    grid-column: 1;
+}
+
+label[for="email"],
+#email {
+    grid-column: 2;
+}
+
+label[for="name"],
+label[for="email"] {
+    grid-row: 1;
+}
+
+#name,
+#email {
+    grid-row: 2;
+}
+
+.kontaktformular label {
     font-family: var(--schrift-titel);
     font-size: 16px;
     line-height: 24px;
@@ -403,8 +429,9 @@ body.dark .karte-bild img {
     text-transform: uppercase;
 }
 
-.feld input,
-.feld textarea {
+.kontaktformular input,
+.kontaktformular textarea {
+    margin-bottom: 8px;
     padding: 8px 16px;
     border: 1px solid var(--farbe-text);
     border-radius: 0;
@@ -413,7 +440,7 @@ body.dark .karte-bild img {
     font: inherit;
 }
 
-.feld textarea {
+.kontaktformular textarea {
     height: 112px;
     padding: 14px 16px;
     resize: vertical;
@@ -460,8 +487,8 @@ body.dark .karte-bild img {
     margin-top: 83px;
 }
 
-.feld input:focus,
-.feld textarea:focus {
+.kontaktformular input:focus,
+.kontaktformular textarea:focus {
     outline: 2px solid var(--farbe-detail);
     outline-offset: -1px;
 }
@@ -472,11 +499,97 @@ body.dark .karte-bild img {
     cursor: default;
 }
 
-@media (max-width: 600px) {
+/* Hover-Effekte */
+nav a,
+#theme-toggle,
+.kartenpunkt,
+.senden {
+    transition: color 0.2s, background-color 0.2s, transform 0.2s;
+}
+
+nav a:hover,
+#theme-toggle:hover,
+.impressum a:hover {
+    color: var(--farbe-detail);
+}
+
+.kartenpunkt:hover {
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+.senden:enabled:hover {
+    background-color: var(--farbe-text);
+    color: var(--farbe-hintergrund-1);
+}
+
+/* Tablet (bis 1100px) */
+@media (max-width: 1100px) {
 
     header {
+        padding: 52px 40px 0;
+    }
+
+    .hero,
+    .projekt,
+    .karte,
+    .wartehaeuser,
+    .ueber-mich,
+    .kontakt {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .hero,
+    .ueber-mich,
+    .kontakt {
+        padding-top: 40px;
+    }
+
+    h1 {
+        font-size: 80px;
+        line-height: 88px;
+    }
+
+    h2 {
+        font-size: 44px;
+        line-height: 56px;
+    }
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+    }
+
+    .hero .etikett,
+    .hero img {
+        margin-top: 0;
+    }
+
+    .wartehaus + .wartehaus {
+        margin-top: 160px;
+    }
+
+    .wartehaus-text {
+        gap: 16px;
+    }
+
+    footer {
+        margin-top: 160px;
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
+
+
+/* Mobile (bis 600px) */
+@media (max-width: 600px) {
+
+    /* Header und Navigation */
+    header {
         position: absolute;
-        top: 72px;
+        top: 24px;
         right: 24px;
         flex-direction: column;
         align-items: flex-end;
@@ -491,9 +604,10 @@ body.dark .karte-bild img {
     }
 
     main {
-        padding-top: 72px;
+        padding-top: 24px;
     }
 
+    /* Schriften */
     h1 {
         max-width: 260px;
         font-size: 56px;
@@ -510,6 +624,7 @@ body.dark .karte-bild img {
         line-height: 32px;
     }
 
+    /* Footer */
     footer {
         flex-direction: column;
         align-items: flex-start;
@@ -529,6 +644,7 @@ body.dark .karte-bild img {
         line-height: 24px;
     }
 
+    /* Startseite */
     .hero,
     .projekt,
     .karte,
@@ -542,6 +658,7 @@ body.dark .karte-bild img {
         flex-direction: column;
         align-items: flex-start;
         gap: 24px;
+        padding-top: 0;
     }
 
     .hero .etikett,
@@ -648,9 +765,10 @@ body.dark .karte-bild img {
         margin-top: 64px;
     }
 
+    /* Über mich und Kontakt */
     .ueber-mich,
     .kontakt {
-        padding: 72px 24px 0;
+        padding: 24px 24px 0;
     }
 
     .ueber-mich-inhalt {
@@ -668,17 +786,14 @@ body.dark .karte-bild img {
         gap: 32px;
     }
 
+    /* Kontaktformular */
     .kontaktformular {
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
         margin-top: 64px;
     }
 
-    .feld-breit {
-        grid-column: auto;
-    }
-
     .senden {
-        justify-self: stretch;
         width: auto;
     }
 

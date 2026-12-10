@@ -1,27 +1,29 @@
+// Dark Mode
 const themeToggle = document.querySelector('#theme-toggle');
 const gespeichertesTheme = localStorage.getItem('theme');
 
 console.log('Gespeichertes Theme:', gespeichertesTheme);
 
 if (gespeichertesTheme === 'dark') {
-    document.body.classList.add('dark');
+    document.body.dataset.theme = 'dark';
     themeToggle.textContent = 'Hell';
 }
 
 themeToggle.addEventListener('click', function () {
-    document.body.classList.toggle('dark');
-
-    if (document.body.classList.contains('dark')) {
-        themeToggle.textContent = 'Hell';
-        localStorage.setItem('theme', 'dark');
-    } else {
+    if (document.body.dataset.theme === 'dark') {
+        document.body.dataset.theme = 'light';
         themeToggle.textContent = 'Dunkel';
-        localStorage.setItem('theme', 'light');
+    } else {
+        document.body.dataset.theme = 'dark';
+        themeToggle.textContent = 'Hell';
     }
+
+    localStorage.setItem('theme', document.body.dataset.theme);
 
     console.log('Theme gewechselt zu:', localStorage.getItem('theme'));
 });
 
+// Kontaktformular
 const kontaktformular = document.querySelector('.kontaktformular');
 
 if (kontaktformular) {
