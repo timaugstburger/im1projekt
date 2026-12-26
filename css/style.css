@@ -522,6 +522,20 @@ nav a:hover,
     color: var(--farbe-hintergrund-1);
 }
 
+/* Breitbild (ab 1792px) */
+@media (min-width: 1792px) {
+    header,
+    main {
+        max-width: 1792px;
+        margin: 0 auto;
+    }
+
+    footer {
+        padding-left: calc(50% - 832px);
+        padding-right: calc(50% - 832px);
+    }
+}
+
 /* Tablet (bis 1100px) */
 @media (max-width: 1100px) {
 
