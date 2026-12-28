@@ -33,8 +33,8 @@ body {
     background-color: var(--farbe-hintergrund-1);
     color: var(--farbe-text);
     font-family: var(--schrift-text);
-    font-size: 18px;
-    line-height: 30px;
+    font-size: 1.125rem;
+    line-height: 1.875rem;
 }
 
 img {
@@ -52,18 +52,18 @@ h3 {
 }
 
 h1 {
-    font-size: 128px;
-    line-height: 144px;
+    font-size: 8rem;
+    line-height: 9rem;
 }
 
 h2 {
-    font-size: 56px;
-    line-height: 72px;
+    font-size: 3.5rem;
+    line-height: 4.5rem;
 }
 
 h3 {
-    font-size: 36px;
-    line-height: 44px;
+    font-size: 2.25rem;
+    line-height: 2.75rem;
 }
 
 .etikett {
@@ -73,8 +73,8 @@ h3 {
     background-color: var(--farbe-detail);
     color: #000000;
     font-family: var(--schrift-titel);
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     font-weight: 500;
     text-transform: uppercase;
 }
@@ -100,8 +100,8 @@ nav a,
 #theme-toggle {
     color: var(--farbe-text);
     font-family: var(--schrift-text);
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     text-decoration: none;
 }
 
@@ -156,8 +156,8 @@ nav a[aria-current="page"] {
 .projekt-text h3 {
     margin-top: 24px;
     font-family: var(--schrift-text);
-    font-size: 18px;
-    line-height: 30px;
+    font-size: 1.125rem;
+    line-height: 1.875rem;
     font-weight: 700;
 }
 
@@ -179,8 +179,8 @@ nav a[aria-current="page"] {
 }
 
 .person h3 {
-    font-size: 24px;
-    line-height: 32px;
+    font-size: 1.5rem;
+    line-height: 2rem;
 }
 
 .person p {
@@ -213,7 +213,7 @@ nav a[aria-current="page"] {
     background-color: var(--farbe-detail);
     color: #000000;
     font-family: var(--schrift-titel);
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: 500;
     text-decoration: none;
     transform: translate(-50%, -50%);
@@ -283,14 +283,15 @@ body[data-theme="dark"] .karte-bild img {
     grid-area: text;
     display: flex;
     flex-direction: column;
+    gap: 30px;
     justify-content: space-between;
     padding-bottom: 31px;
 }
 
 .wartehaus-text h4 {
     margin: 0;
-    font-size: 18px;
-    line-height: 30px;
+    font-size: 1.125rem;
+    line-height: 1.875rem;
 }
 
 .wartehaus-text p {
@@ -308,8 +309,8 @@ body[data-theme="dark"] .karte-bild img {
     gap: 32px;
     margin-top: 16px;
     font-family: var(--schrift-titel);
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     font-weight: 500;
 }
 
@@ -321,8 +322,8 @@ footer {
     margin-top: 421px;
     padding: 36px 64px;
     background-color: var(--farbe-hintergrund-2);
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
 }
 
 footer p {
@@ -335,8 +336,8 @@ footer p {
 }
 
 .ueber-mich h1 {
-    font-size: 56px;
-    line-height: 72px;
+    font-size: 3.5rem;
+    line-height: 4.5rem;
 }
 
 .ueber-mich-inhalt {
@@ -355,8 +356,8 @@ footer p {
 
 .ueber-mich-text h2 {
     font-family: var(--schrift-text);
-    font-size: 18px;
-    line-height: 30px;
+    font-size: 1.125rem;
+    line-height: 1.875rem;
     font-weight: 700;
 }
 
@@ -383,8 +384,8 @@ footer p {
 }
 
 .kontakt h1 {
-    font-size: 56px;
-    line-height: 72px;
+    font-size: 3.5rem;
+    line-height: 4.5rem;
 }
 
 .kontaktformular {
@@ -423,8 +424,8 @@ label[for="email"] {
 
 .kontaktformular label {
     font-family: var(--schrift-titel);
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     font-weight: 500;
     text-transform: uppercase;
 }
@@ -454,8 +455,8 @@ label[for="email"] {
     background-color: var(--farbe-detail);
     color: #121212;
     font-family: var(--schrift-titel);
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     font-weight: 500;
     cursor: pointer;
 }
@@ -468,8 +469,8 @@ label[for="email"] {
 .impressum h3 {
     margin-top: 24px;
     font-family: var(--schrift-text);
-    font-size: 18px;
-    line-height: 30px;
+    font-size: 1.125rem;
+    line-height: 1.875rem;
     font-weight: 700;
 }
 
@@ -560,13 +561,13 @@ nav a:hover,
     }
 
     h1 {
-        font-size: 80px;
-        line-height: 88px;
+        font-size: 5rem;
+        line-height: 5.5rem;
     }
 
     h2 {
-        font-size: 44px;
-        line-height: 56px;
+        font-size: 2.75rem;
+        line-height: 3.5rem;
     }
 
     .hero {
@@ -585,9 +586,6 @@ nav a:hover,
         margin-top: 160px;
     }
 
-    .wartehaus-text {
-        gap: 16px;
-    }
 
     footer {
         margin-top: 160px;
@@ -624,18 +622,18 @@ nav a:hover,
     /* Schriften */
     h1 {
         max-width: 260px;
-        font-size: 56px;
-        line-height: 72px;
+        font-size: 3.5rem;
+        line-height: 4.5rem;
     }
 
     h2 {
-        font-size: 36px;
-        line-height: 44px;
+        font-size: 2.25rem;
+        line-height: 2.75rem;
     }
 
     h3 {
-        font-size: 24px;
-        line-height: 32px;
+        font-size: 1.5rem;
+        line-height: 2rem;
     }
 
     /* Footer */
@@ -655,7 +653,7 @@ nav a:hover,
     }
 
     nav ul {
-        line-height: 24px;
+        line-height: 1.5rem;
     }
 
     /* Startseite */
@@ -701,8 +699,8 @@ nav a:hover,
     }
 
     .person p {
-        font-size: 16px;
-        line-height: 24px;
+        font-size: 1rem;
+        line-height: 1.5rem;
     }
 
     .karte {
@@ -711,8 +709,8 @@ nav a:hover,
 
     .karte p {
         margin: 24px 0;
-        font-size: 16px;
-        line-height: 24px;
+        font-size: 1rem;
+        line-height: 1.5rem;
     }
 
     .karte-bild {
